@@ -71,6 +71,7 @@ Busco soluções **simples, úteis, verificáveis e bem documentadas**. Em proje
 
 ## Contato e projetos
 
+- 🔗 **[LinkedIn](https://www.linkedin.com/in/alvaro-bonifacio/)** — trajetória profissional, gestão de TI, projetos e experiência em Dados e IA
 - 🌐 **[CDMF-Lab](https://www.cdmf.ia.br)** — pesquisa aplicada, soluções analíticas e conteúdos sobre tecnologia e mercado financeiro
 - 💻 **[GitHub](https://github.com/alvarobonifacio1980?tab=repositories)** — repositórios e documentação técnica
 
