@@ -13,7 +13,7 @@ Profissional de Tecnologia da Informação com atuação **desde 1997**, combina
 | :--- | :--- |
 | **Análise de Dados, BI e SQL** | [ETL, dashboards Power BI/Tableau e SQL aplicado à gestão de serviços](https://github.com/alvarobonifacio1980/Analise-de-Dados) |
 | **Inteligência Tributária e Analytics** | [Painel executivo fiscal para o setor ferroviário, com dados públicos, conciliações e simuladores](https://github.com/alvarobonifacio1980/inteligencia-tributaria) |
-| **Machine Learning e Deep Learning** | [Comparações entre modelos, LSTM, GRU, TCN, Transformer e ensembles](https://github.com/alvarobonifacio1980/Aprendizado-de-Maquina) |
+| **Machine Learning e Deep Learning** | [Comparações entre modelos, LSTM, GRU, TCN, Transformer e ensembles](https://github.com/alvarobonifacio1980/Aprendizado-de-Maquina) · [RATE-LSTM: previsão de preços com variações temporais](https://github.com/alvarobonifacio1980/RATE-LSTM) |
 | **Mineração de Dados** | [Agrupamento, associação, classificação e regressão](https://github.com/alvarobonifacio1980/Mineracao-de-Dados) |
 | **Aplicações em Python e IA** | [BazinBot](https://github.com/alvarobonifacio1980/BazinBot) · [Chatbot](https://github.com/alvarobonifacio1980/chatbot) · [FotoImagem](https://github.com/alvarobonifacio1980/foto_imagem) |
 
@@ -44,6 +44,7 @@ Capturas reais das interfaces publicadas no Render, obtidas automaticamente pelo
 | Projeto | O que demonstra | Repositório |
 | :--- | :--- | :--- |
 | **Aprendizado de Máquina** | Comparações de modelos estatísticos, XGBoost, redes neurais e ensembles para previsão de volatilidade financeira. | [Ver notebooks e documentação](https://github.com/alvarobonifacio1980/Aprendizado-de-Maquina) |
+| **RATE-LSTM** | Desenvolvimento experimental de uma LSTM com variações temporais como informação auxiliar para previsão de preços da PETR4, incluindo calibração, análise de robustez e código com resultados registrados. | [Ver código, resultados e metodologia](https://github.com/alvarobonifacio1980/RATE-LSTM) |
 | **Mineração de Dados** | Preparação de dados e EDA, agrupamento, regras de associação, classificação e regressão. | [Ver notebooks e dados](https://github.com/alvarobonifacio1980/Mineracao-de-Dados) |
 | **Análise de Dados** | ETL e EDA com Python, dashboards Power BI e Tableau, estudos de séries financeiras e case de SQL aplicado à gestão de serviços de TI. | [Ver projetos](https://github.com/alvarobonifacio1980/Analise-de-Dados) |
 | **Inteligência Tributária** | Painel gerencial de análise fiscal e financeira no setor ferroviário, com indicadores, conciliação de dados públicos (CVM/DIRBI), DVA/DFC, cenários de créditos, CAPEX e reforma tributária; coleta e validações em Python e interface em React/ECharts. | [Abrir painel](https://alvarobonifacio1980.github.io/inteligencia-tributaria/) · [Ver código e metodologia](https://github.com/alvarobonifacio1980/inteligencia-tributaria) |
